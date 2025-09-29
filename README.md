@@ -19,97 +19,30 @@
 - 🔄 **Восстановление** смешанных файлов
 - 🎵 **Поддержка** аудио, VST, проектов, пресетов, MIDI, документов
 
-## 🗂️ Структура библиотеки
-
-Программа создает следующую структуру папок:
-
-```
-D:/Universal Library/
-├── DRUMS/
-│   ├── Kick/
-│   ├── Snare/
-│   ├── Hi-Hat/
-│   ├── Crash/
-│   ├── Ride/
-│   ├── Perc/
-│   ├── Clap/
-│   └── Rim/
-├── BASS/
-│   ├── Sub/
-│   ├── Reese/
-│   ├── Acid/
-│   ├── Pluck/
-│   └── Wobble/
-├── LEADS/
-│   ├── Pluck/
-│   ├── Saw/
-│   ├── Square/
-│   ├── Arp/
-│   └── Sequence/
-├── PADS/
-│   ├── Ambient/
-│   ├── Warm/
-│   ├── Dark/
-│   ├── Bright/
-│   └── Strings/
-├── FX/
-│   ├── Riser/
-│   ├── Impact/
-│   ├── Sweep/
-│   ├── Reverse/
-│   ├── Noise/
-│   └── Glitch/
-├── VOCALS/
-│   ├── Chops/
-│   ├── Phrases/
-│   ├── Adlibs/
-│   ├── Hooks/
-│   └── Acapella/
-├── LOOPS/
-│   ├── Melodic/
-│   ├── Drum/
-│   ├── Bass/
-│   ├── Ambient/
-│   └── Percussion/
-├── VST_PLUGINS/
-│   ├── Synths/
-│   ├── Effects/
-│   ├── Instruments/
-│   └── Utilities/
-├── PROJECTS/
-│   ├── FL_Studio/
-│   ├── Ableton/
-│   ├── Logic/
-│   ├── Cubase/
-│   ├── Reaper/
-│   └── Other/
-├── PRESETS/
-├── MIDI/
-├── DOCUMENTS/
-├── DUPLICATES/
-├── UNCATEGORIZED/
-└── DATABASE/
-    ├── library.db
-    └── sort_log.txt
-```
-
 ## 🚀 Установка и запуск
 
 ### Требования
 - Python 3.7+
 - tkinter (обычно входит в Python)
+- SQLAlchemy (для ORM-слоя)
 
 ### Быстрая установка
 
 #### Windows
 ```bash
 # Скачайте и распакуйте архив
+# Установите зависимости
+pip install -r requirements.txt
+
 # Запустите start.bat или выполните:
 python run.py
 ```
 
 #### Linux/macOS
 ```bash
+# Установите зависимости
+pip install -r requirements.txt
+
 # Сделайте скрипт исполняемым
 chmod +x start.sh
 
@@ -126,7 +59,7 @@ pip install sample-sorter
 sample-sorter
 ```
 
-## �� Как использовать
+## 🎯 Как использовать
 
 ### Основная программа (Sample Sorter)
 1. **Запустите программу** - откроется главное окно
@@ -283,8 +216,95 @@ sample-sorter
 
 Этот проект распространяется под лицензией MIT. См. файл [LICENSE](LICENSE) для подробностей.
 
----
+## 🚀 Новая архитектура
 
+Проект теперь включает в себя ORM-слой на основе SQLAlchemy для более гибкой работы с базой данных. Это позволяет:
+
+- Легче масштабировать приложение
+- Упростить работу с базой данных
+- Повысить надежность и безопасность
+- Обеспечить лучшую поддержку в будущем
+
+Для установки зависимостей выполните:
+```bash
+pip install -r requirements.txt
+```
+
+## 🗂️ Структура библиотеки
+
+Программа создает следующую структуру папок:
+
+```
+D:/Universal Library/
+├── DRUMS/
+│   ├── Kick/
+│   ├── Snare/
+│   ├── Hi-Hat/
+│   ├── Crash/
+│   ├── Ride/
+│   ├── Perc/
+│   ├── Clap/
+│   └── Rim/
+├── BASS/
+│   ├── Sub/
+│   ├── Reese/
+│   ├── Acid/
+│   ├── Pluck/
+│   └── Wobble/
+├── LEADS/
+│   ├── Pluck/
+│   ├── Saw/
+│   ├── Square/
+│   ├── Arp/
+│   └── Sequence/
+├── PADS/
+│   ├── Ambient/
+│   ├── Warm/
+│   ├── Dark/
+│   ├── Bright/
+│   └── Strings/
+├── FX/
+│   ├── Riser/
+│   ├── Impact/
+│   ├── Sweep/
+│   ├── Reverse/
+│   ├── Noise/
+│   └── Glitch/
+├── VOCALS/
+│   ├── Chops/
+│   ├── Phrases/
+│   ├── Adlibs/
+│   ├── Hooks/
+│   └── Acapella/
+├── LOOPS/
+│   ├── Melodic/
+│   ├── Drum/
+│   ├── Bass/
+│   ├── Ambient/
+│   └── Percussion/
+├── VST_PLUGINS/
+│   ├── Synths/
+│   ├── Effects/
+│   ├── Instruments/
+│   └── Utilities/
+├── PROJECTS/
+│   ├── FL_Studio/
+│   ├── Ableton/
+│   ├── Logic/
+│   ├── Cubase/
+│   ├── Reaper/
+│   └── Other/
+├── PRESETS/
+├── MIDI/
+├── DOCUMENTS/
+├── DUPLICATES/
+├── UNCATEGORIZED/
+└── DATABASE/
+    ├── library.db
+    └── sort_log.txt
+```
+
+---
 **Sample Sorter** - сделайте вашу библиотеку сэмплов организованной! 🎵
 
-**Разработано AENDY STUDIO** © 2025    
+**Разработано AENDY STUDIO** © 2025

@@ -6,10 +6,12 @@
 # sqlite3 is included with Python standard library
 # os, threading, datetime are included with Python standard library
 
-# No external dependencies required
-# This application uses only Python standard library modules
+# ORM dependencies
+SQLAlchemy>=2.0.0
+
+# No other external dependencies required for core functionality
 
 # Optional: For development and testing
 # pytest>=7.0.0
 # black>=22.0.0
-# flake8>=4.0.0 
+# flake8>=4.0.0
